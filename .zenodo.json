@@ -9,15 +9,15 @@
       "affiliation": "Independent researcher"
     }
   ],
-  "description": "<p>An introduction, without equations, to a research paper on how far the shape of a light cone can be distorted by a gravitational wave, as measured by a sharp bound on the conformal excursion of a null cone in terms of affine length. The paper has the proofs; this note has the idea, and it says which claims are proved and which are only computed.</p>",
+  "description": "<p>An introduction, without equations, to a research paper on how far the shape of a light cone can be distorted by a gravitational wave, as measured by a sharp bound on the conformal excursion of a null cone in terms of affine length. The paper has the proofs; this note has the idea, and it says which claims are proved and which are only computed. This version is a correction: the clock is the distance a bundle of rays needs to grow to its final size, not a limit before the rays cross, and the text no longer calls the distortion gravitational memory.</p>",
   "keywords": [
     "null cone",
-    "gravitational memory",
+    "conformal excursion",
     "focusing",
     "hyperbolic plane"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24572220",
