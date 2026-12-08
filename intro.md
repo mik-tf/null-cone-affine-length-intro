@@ -2,7 +2,7 @@
 title: 'How far can light twist a shape? `\\[1.2ex]\large\itshape`{=latex} An introduction to Affine length bounds the conformal excursion on a null cone: a sharp focusing inequality'
 description: "Introduction without equations: how far a gravitational wave can distort a flash of light, why its shape traces a hyperbolic-plane path whose length measures the distortion, and what is proved. This version is a correction: the clock is the distance a bundle of rays needs to grow to its final size, not a limit before the rays cross, and the text no longer calls the distortion gravitational memory."
 author: "Michaël Perreault"
-date: "2026-12-04"
+date: "2026-12-08"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -10,19 +10,14 @@ footer: "© 2026 Michaël Perreault · CC BY 4.0"
 pageof: true
 date_footer: "YYYY-MM-DD"
 header_title: "How far can light twist a shape?"
+header-includes:
+  - \usepackage{float}
+  - \floatplacement{figure}{H}
 ---
 
 DOI of this text: [doi:10.5281/zenodo.24576187](https://doi.org/10.5281/zenodo.24576187)
 
 This is an introduction to the research paper *Affine length bounds the conformal excursion on a null cone: a sharp focusing inequality* [Per26], by the same author. The paper has the proofs. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are proved and which are only computed.
-
-# Correction (v1.0.4) {#correction}
-
-Version 1.0.3 described the clock wrongly. It said the clock is how far a cone can run before its rays cross, and that distortion makes the rays cross sooner. The paper does not say that. The clock is the distance a ray and the thin bundle of light around it need, while the bundle is still spreading, to grow from the starting size to the final size. Distortion makes that distance longer. The result does not say that rays ever cross. The label under Figure 3 is corrected in the same way.
-
-Five more statements of version 1.0.3 are corrected. It called the lasting distortion gravitational memory; the paper does not use that name for it. It said there is one ceiling for each clock; the ceiling also depends on the starting size. It said one extreme case reaches the ceiling; no ray reaches it. It called the grey line of Figure 3 an older bound; it is the elementary bound that the paper derives itself. And it said the exact limit shows how safe the source paper's finiteness argument is; as the paper reads it, that argument does not use these bounds, and the paper takes no position on the argument. The items on the gap in a side check and on matter now carry the conditions and cautions that the paper states. The numbers are unchanged, except that "about 16 times" is now "about 16.5 times". All of these statements also stood in versions 1.0 to 1.0.2.
-
-**Correction (v1.0.3).** Versions 1.0 to 1.0.2 said that the looseness of the source paper's leading factor was computed only and rested on a law that was not proved. The paper proves that law and the limit of the ratio (since its version 1.1.0). Only the finite-range values are computed. Version 1.0.3 made this change without saying so.
 
 # A flash of light
 
@@ -44,9 +39,9 @@ Forget the size of the sphere for a moment and look only at its shape: round, sl
 
 Now follow one ray as it travels outward. At each moment the shape of the light around it is some point on the disk. As the light moves on, the point moves. So the whole trip draws a **path** on the hyperbolic plane.
 
-The length of that path is the total distortion the light has suffered along the way. A short path means the shape barely changed. A long path means it was bent and twisted a lot, even if it ended up near where it began.
-
 ![Every point of the disk is a possible shape. The path starts at the round sphere and wanders as the light travels outward. Sketch, not computed.](figures/intro_fig2_path.png){width=55%}
+
+The length of that path is the total distortion the light has suffered along the way. A short path means the shape barely changed. A long path means it was bent and twisted a lot, even if it ended up near where it began.
 
 # Gravity sets a clock
 
@@ -68,9 +63,9 @@ The paper gives that ceiling **exactly**. Two numbers go in: the clock, and the 
 
 Turn the statement around and it reads like a rule of thumb. **A big change of shape needs a long clock.** If the shape changes a lot on the way, the bundle needs a long clock to reach its final size. For a given starting size, a short clock allows only a small change of shape. By itself this does not say that the rays ever cross.
 
-The first version of the result is for **one ray**: follow a single thread and bound its path. A second result, for the **whole cone** at once, is also proved. It averages the distortion over all the rays of the cone, and it contains the older, classical bound on the area of the cone as the special case where there is no distortion at all. Whenever there is some distortion, the new bound is stronger.
-
 ![The largest possible distortion for each clock value. The blue line is the exact bound. The grey line is the elementary bound that follows in a few lines from the focusing equation (Section 5 of the paper). The gap between them is the gain. The rough version of [Cha26] lies well above both and is not drawn. Computed from the paper's closed formula, with the starting size set to one part in a thousand.](figures/intro_fig3_bounds.png){width=80%}
+
+The first version of the result is for **one ray**: follow a single thread and bound its path. A second result, for the **whole cone** at once, is also proved. It averages the distortion over all the rays of the cone, and it contains the older, classical bound on the area of the cone as the special case where there is no distortion at all. Whenever there is some distortion, the new bound is stronger.
 
 # What is new
 
@@ -128,3 +123,11 @@ DOI: [doi:10.5281/zenodo.24572220](https://doi.org/10.5281/zenodo.24572220)
 [Glo23] J. Glowney, *Arithmoí: A Study of Mathematical Cohesiveness in Physics and Metaphysics*, Book 1, First Edition, Athene Noctua, 2023.
 
 [Per26] M. Perreault, *Affine length bounds the conformal excursion on a null cone: a sharp focusing inequality*, 2026, Zenodo. [doi:10.5281/zenodo.24572220](https://doi.org/10.5281/zenodo.24572220).
+
+# Correction (v1.0.4) {#correction}
+
+Version 1.0.3 described the clock wrongly. It said the clock is how far a cone can run before its rays cross, and that distortion makes the rays cross sooner. The paper does not say that. The clock is the distance a ray and the thin bundle of light around it need, while the bundle is still spreading, to grow from the starting size to the final size. Distortion makes that distance longer. The result does not say that rays ever cross. The label under Figure 3 is corrected in the same way.
+
+Five more statements of version 1.0.3 are corrected. It called the lasting distortion gravitational memory; the paper does not use that name for it. It said there is one ceiling for each clock; the ceiling also depends on the starting size. It said one extreme case reaches the ceiling; no ray reaches it. It called the grey line of Figure 3 an older bound; it is the elementary bound that the paper derives itself. And it said the exact limit shows how safe the source paper's finiteness argument is; as the paper reads it, that argument does not use these bounds, and the paper takes no position on the argument. The items on the gap in a side check and on matter now carry the conditions and cautions that the paper states. The numbers are unchanged, except that "about 16 times" is now "about 16.5 times". All of these statements also stood in versions 1.0 to 1.0.2.
+
+**Correction (v1.0.3).** Versions 1.0 to 1.0.2 said that the looseness of the source paper's leading factor was computed only and rested on a law that was not proved. The paper proves that law and the limit of the ratio (since its version 1.1.0). Only the finite-range values are computed. Version 1.0.3 made this change without saying so.
